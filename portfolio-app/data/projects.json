@@ -1,0 +1,40 @@
+[
+  {
+    "id": "1",
+    "name": "AI Chatbot Assistant",
+    "description": "A conversational AI chatbot built with Python and NLP techniques. Uses machine learning to understand user queries and provide intelligent responses.",
+    "technologies": ["Python", "TensorFlow", "NLP", "Flask", "React"],
+    "githubLink": "https://github.com/yourusername/ai-chatbot",
+    "liveLink": "https://ai-chatbot-demo.vercel.app"
+  },
+  {
+    "id": "2",
+    "name": "Data Visualization Dashboard",
+    "description": "Interactive dashboard for visualizing complex datasets. Features real-time data updates and customizable charts using D3.js and React.",
+    "technologies": ["React", "D3.js", "Node.js", "MongoDB", "Express"],
+    "githubLink": "https://github.com/yourusername/data-viz-dashboard",
+    "liveLink": "https://dataviz-demo.vercel.app"
+  },
+  {
+    "id": "3",
+    "name": "Image Classification Model",
+    "description": "Deep learning model for image classification using CNN. Trained on custom dataset with 95% accuracy. Includes web interface for real-time predictions.",
+    "technologies": ["Python", "PyTorch", "OpenCV", "FastAPI", "Docker"],
+    "githubLink": "https://github.com/yourusername/image-classifier"
+  },
+  {
+    "id": "4",
+    "name": "E-Commerce Platform",
+    "description": "Full-stack e-commerce application with user authentication, product management, shopping cart, and payment integration.",
+    "technologies": ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Stripe"],
+    "githubLink": "https://github.com/yourusername/ecommerce-platform",
+    "liveLink": "https://ecommerce-demo.vercel.app"
+  },
+  {
+    "id": "5",
+    "name": "Sentiment Analysis Tool",
+    "description": "ML-powered tool for analyzing sentiment in text data. Features batch processing, API integration, and detailed analytics dashboard.",
+    "technologies": ["Python", "Scikit-learn", "Pandas", "Flask", "React"],
+    "githubLink": "https://github.com/yourusername/sentiment-analyzer"
+  }
+]
